@@ -34,6 +34,29 @@ a{color:var(--ac)}
 table{border-collapse:collapse;width:100%;min-width:480px}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--bd);vertical-align:top}
 th{color:var(--mut);font-size:.85rem}
+
+.deck{position:relative}
+.sl{display:none;min-height:340px;border:1px solid var(--bd);border-radius:12px;padding:20px;background:var(--bg)}
+.sl.on{display:block}
+.eb{font-size:.8rem;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;margin:0 0 4px}
+.sl h3{margin:0 0 14px;font-size:1.3rem}
+.cs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.c{border-radius:10px;padding:12px 14px;border-left:6px solid var(--mut);background:var(--card)}
+.c.alta{border-color:#B4412F}.c.media{border-color:#D9902F}.c.baja{border-color:#2f8f5b}
+.c b.big{display:block;font-size:1.5rem;margin:4px 0}
+.c small{color:var(--mut)}
+.fl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fl .st{flex:1 1 150px;background:var(--ac2);border-radius:10px;padding:12px}
+.fl .ar{font-size:1.6rem;color:#B4412F}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.tl .c b.n{font-size:1.4rem;display:block}
+.law{display:grid;gap:8px}
+.law div{background:var(--card);border-radius:8px;padding:10px 12px;border:1px solid var(--bd)}
+blockquote{margin:8px 0 0;padding-left:12px;border-left:3px solid var(--ac);font-style:italic}
+.ctl{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px}
+.ctl button{background:var(--ac);color:var(--bg);border:0;border-radius:99px;padding:8px 18px;font-size:.95rem;cursor:pointer}
+.ctl button:disabled{opacity:.35;cursor:default}
+.ctl span{color:var(--mut);font-size:.9rem}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:20px 16px 30px}
 </style>
 </head>
@@ -44,7 +67,7 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;padding:20px 16px 30p
 <p>Guía de consulta sobre el programa de la Policía Local dedicado a la protección y promoción de los derechos de la infancia y la adolescencia.</p>
 </header>
 <nav>
-<a href="#que">Qué es</a><a href="#funciones">Funciones</a><a href="#implantar">Implantación</a><a href="#formacion">Formación</a><a href="#marco">Marco normativo</a><a href="#coord">Coordinación</a><a href="#fuentes">Fuentes</a>
+<a href="#que">Qué es</a><a href="#funciones">Funciones</a><a href="#implantar">Implantación</a><a href="#formacion">Formación</a><a href="#marco">Marco normativo</a><a href="#coord">Coordinación</a><a href="#diapositivas">Diapositivas</a><a href="#fuentes">Fuentes</a>
 </nav>
 <main>
 
@@ -112,6 +135,59 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;padding:20px 16px 30p
 <li>Asociaciones de madres y padres (AMPAs) y entidades del tercer sector.</li>
 </ul>
 <p>Ejemplos andaluces: las Policías Locales de Sevilla, Granada, Córdoba, Mijas, Mairena del Aljarafe, Aracena, Lora del Río, Priego de Córdoba, Turre y Mojácar cuentan con agentes tutores o participan en el programa.</p>
+</section>
+
+<section id="diapositivas">
+<h2>Diapositivas: tipos de absentismo y actuación</h2>
+<div class="deck" id="deck">
+<div class="sl on"><p class="eb">PR-001 · Absentismo escolar</p><h3>Tipos de absentismo</h3><div class="cs">
+<div class="c alta"><b>Alta intensidad</b><b class="big">&gt; 50%</b><small>Supera el 50% del tiempo lectivo mensual</small></div>
+<div class="c media"><b>Media intensidad</b><b class="big">20–50%</b><small>Entre el 20% y el 50% del tiempo lectivo mensual</small></div>
+<div class="c baja"><b>Baja intensidad</b><b class="big">&lt; 20%</b><small>Inferior al 20% del tiempo lectivo mensual</small></div></div></div>
+
+<div class="sl"><p class="eb">PR-004 · Menor de edad en riesgo social</p><h3>Riesgo leve o moderado</h3><div class="fl">
+<div class="st"><small>Situación</small><br><b>Menor en situación de riesgo leve/moderado</b></div><span class="ar">→</span>
+<div class="st"><small>Paso 1</small><br><b>Hoja SIMIA</b></div><span class="ar">→</span>
+<div class="st"><small>Paso 2</small><br><b>Servicios Sociales (Valórame)</b></div></div></div>
+
+<div class="sl"><p class="eb">PR-006 · Acoso y violencia entre iguales en entorno escolar</p><h3>Presuntos agresores</h3><div class="cs">
+<div class="c"><b>Centros docentes</b><br>Medidas disciplinarias (Decretos 327/2010 y 328/2010).</div>
+<div class="c alta"><b>Menores de 14 años</b><br>Comunicar hechos a Fiscalía + SPM, entendiéndose la situación como un factor de riesgo. Informe o traspaso a FCSE para su seguimiento, o se tramitarán directamente a los órganos judiciales.</div>
+<div class="c media"><b>Mayores de 14 años</b><br>Actuación en base a la LORPM.</div>
+<div class="c baja"><b>Primeras diligencias</b><br>En los casos anteriores, exista o no denuncia del perjudicado, se deben realizar las primeras diligencias de prevención y aseguramiento y tramitarlas según lo estipulado.</div></div></div>
+
+<div class="sl"><p class="eb">Derivación según gravedad</p><h3>2 niveles de gravedad</h3><div class="cs">
+<div class="c media"><b>Leve/Moderado</b><b class="big">↓</b>Servicios Sociales del Ayto.</div>
+<div class="c alta"><b>Grave</b><b class="big">↓</b>Servicio de Protección de Menores</div></div></div>
+
+<div class="sl"><p class="eb">2 autoridades</p><h3>Riesgo / Desamparo</h3><div class="cs">
+<div class="c"><b class="big">SPM</b><small>(Trabajadores sociales, psicólogos, juristas…)</small><br>Órgano administrativo y técnico. <b>No es un cuerpo policial.</b><ul><li>Consejería Inclusión Social…</li><li>Asumen la tutela del menor</li><li>Deciden el centro donde irá</li></ul></div>
+<div class="c baja"><b class="big">APROME</b><small>(Área de Protección de Menores de la Policía Autónoma)</small><br>Localización y traslado.</div></div></div>
+
+<div class="sl"><p class="eb">Teléfonos de ayuda · 24 h · Gratis</p><h3>Infancia y adolescencia</h3><div class="cs">
+<div class="c baja"><small>Información general en materia de infancia y adolescencia</small><b class="big">900 92 11 11</b></div>
+<div class="c baja"><small>Notificación de posibles situaciones de maltrato infantil</small><b class="big">900 85 18 18</b></div>
+<div class="c baja"><small>Línea de ayuda a la infancia</small><b class="big">116111</b></div>
+<div class="c baja"><small>Servicio de WhatsApp</small><b class="big">689967501</b></div></div></div>
+
+<div class="sl"><p class="eb">Funciones de un agente tutor/a</p><h3>Resolución de conflictos privados</h3><div class="law"><div><b>Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad</b><br>Artículo 53.1.i<blockquote>i) Cooperar en la resolución de los conflictos privados <u>cuando sean requeridos para ello</u>.</blockquote></div></div></div>
+
+<div class="sl"><p class="eb">Legislación</p><h3>Comunidad Autónoma de Andalucía</h3><div class="law">
+<div><b>Ley Orgánica 3/2020</b> · De 29 de diciembre, Ley de Educación (LOMLOE, estatal).</div>
+<div><b>Ley 17/2007</b> · De 10 de diciembre, de Educación en Andalucía.</div>
+<div><b>Decreto 327/2010</b> · De 13 de julio, Reglamento Orgánico de los Institutos de Educación Secundaria.</div>
+<div><b>Decreto 328/2010</b> · De 13 de julio, Reglamento Orgánico de educación infantil y primaria, y de los centros públicos específicos de educación especial.</div>
+<div><b>Decreto 19/2007</b> · De 23 de enero, por el que se adoptan medidas para la promoción de la cultura de paz y la mejora de la convivencia en los centros educativos sostenidos con fondos públicos.</div>
+<div><b>Orden de 20 de junio de 2011</b> · Protocolo de actuación en supuestos de acoso escolar.</div></div></div>
+
+<div class="ctl"><button id="pv" type="button">← Anterior</button><span id="ct">1 / 8</span><button id="nx" type="button">Siguiente →</button></div>
+</div>
+<script>
+(function(){var d=document.getElementById('deck'),sl=d.querySelectorAll('.sl'),i=0,pv=document.getElementById('pv'),nx=document.getElementById('nx'),ct=document.getElementById('ct');
+function go(n){i=Math.max(0,Math.min(sl.length-1,n));sl.forEach(function(e,k){e.classList.toggle('on',k===i)});ct.textContent=(i+1)+' / '+sl.length;pv.disabled=i===0;nx.disabled=i===sl.length-1}
+pv.onclick=function(){go(i-1)};nx.onclick=function(){go(i+1)};
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});go(0)})();
+</script>
 </section>
 
 <section id="fuentes">
